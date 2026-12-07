@@ -1,0 +1,148 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f7f5;
+  font-family: Arial, sans-serif;
+}
+
+.signup-momoh {
+  width: 90%;
+  max-width: 1000px;
+  min-height: 550px;
+  display: flex;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px #0002;
+}
+
+.signup-prosper {
+  width: 50%;
+  background: black;
+  padding: 20px;
+}
+
+.signup-prosper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.signup-boy {
+  width: 50%;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  background: white;
+}
+
+.signup-boy h2 {
+  color: #174d36;
+  font-size: 30px;
+}
+
+.signup-boy p {
+  color: #777;
+}
+
+.signup-boy > input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+.signup-boy input:focus {
+  border-color: #174d36;
+}
+
+.password-box {
+  width: 100%;
+  position: relative;
+}
+
+.password-box input {
+  width: 100%;
+  padding: 13px 65px 13px 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+.eye-button {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #174d36;
+  cursor: pointer;
+}
+
+.signup-hungry {
+  width: 100%;
+  padding: 14px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.signup-hungry:hover {
+  background: #174d36;
+}
+
+.signup-hungry:disabled,
+.login-hungry:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-text {
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-text a {
+  color: #174d36;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .signup-momoh {
+    position: static;
+    transform: none;
+    width: 95%;
+    min-height: auto;
+    margin: 20px auto;
+    flex-direction: column;
+  }
+
+  .signup-prosper,
+  .signup-boy {
+    width: 100%;
+  }
+
+  .signup-prosper {
+    height: 220px;
+  }
+
+  .signup-boy {
+    padding: 30px 20px;
+  }
+}
