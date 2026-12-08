@@ -1,0 +1,175 @@
+
+:root {
+  --bg: #ebf6f2;
+  --ink: #000;
+  --accent: #000;
+  --accent-ink: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+#root {
+  min-height: 100vh;
+}
+
+.praiden {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  
+}
+
+
+
+.nav {
+  height: 75px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+  background: #A68F7D;
+  position: relative;
+  z-index: 5;
+}
+
+.nav img {
+  width: 0px;
+  height: 0px;
+  object-fit: cover;
+  border-radius: 50px;
+}
+
+.prosper {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: black;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+ 
+    font-size: 32px;
+    font-weight: bold;
+
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+
+
+.momoh {
+  flex: 1;
+  min-height: 600px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.hungry-day{
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+
+
+.slide {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 750px;
+  animation: fadeIn 0.6s ease;
+}
+
+.slide h1 {
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  margin: 0 0 14px;
+  line-height: 1.15;
+  color: white;
+}
+
+.slide p {
+  font-size: 1.15rem;
+  color: white;
+  max-width: 46ch;
+  margin: 0 0 28px;
+}
+
+
+
+.btn {
+  background: black;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+@media (max-width: 600px) {
+  .nav {
+    padding: 0 20px;
+  }
+
+  .prosper {
+    font-size: 1.2rem;
+  }
+
+  .momoh {
+    min-height: 500px;
+  }
+
+  .slide h1 {
+    font-size: 2.2rem;
+  }
+
+  .slide p {
+    font-size: 1rem;
+  }
+}

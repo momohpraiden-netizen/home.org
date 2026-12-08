@@ -1,0 +1,160 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f7f5;
+  font-family: Arial, sans-serif;
+}
+
+.login-momoh {
+  width: 90%;
+  max-width: 1000px;
+  min-height: 490px;
+  display: flex;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px #0002;
+}
+
+.login-prosper {
+  width: 50%;
+  background: black;
+  padding: 20px;
+}
+
+.login-prosper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.login-boy {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  background: white;
+}
+
+.login-boy h2 {
+  color: #174d36;
+  font-size: 30px;
+}
+
+.login-boy p {
+  color: #777;
+  font-size: 14px;
+}
+
+.login-boy > input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+.login-boy input:focus {
+  border-color: #174d36;
+}
+
+.login-password {
+  width: 100%;
+  position: relative;
+}
+
+.login-password input {
+  width: 100%;
+  padding: 13px 65px 13px 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  outline: none;
+}
+
+.login-eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #174d36;
+  cursor: pointer;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.login-options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #777;
+}
+
+.login-options a {
+  color: #174d36;
+  text-decoration: none;
+}
+
+.login-hungry {
+  width: 100%;
+  padding: 14px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.login-hungry:hover {
+  background: #174d36;
+}
+
+.login-signup {
+  text-align: center;
+}
+
+.login-signup a {
+  color: #174d36;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .login-momoh {
+    position: static;
+    transform: none;
+    width: 95%;
+    margin: 20px auto;
+    flex-direction: column;
+  }
+
+  .login-prosper,
+  .login-boy {
+    width: 100%;
+  }
+
+  .login-prosper {
+    height: 220px;
+  }
+
+  .login-boy {
+    padding: 30px 20px;
+  }
+}
