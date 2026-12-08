@@ -1,5 +1,4 @@
 
-
 import { useState } from "react";
 import img from "../images/momoh2.jpg";
 import "./Login.css";
@@ -25,10 +24,8 @@ export default function Login() {
 
     setLoading(true);
 
-    setTimeout(() => {
+    try {
       const success = login(email.trim(), password);
-
-      setLoading(false);
 
       if (success) {
         setEmail("");
@@ -36,9 +33,16 @@ export default function Login() {
         setShowPassword(false);
         navigate("/boy2");
       } else {
-        alert("Account not found or password is incorrect. Please sign up first.");
+        alert(
+          "Account not found or password is incorrect. Please sign up first."
+        );
       }
-    }, 700);
+    } catch (error) {
+      console.error("Login error:", error);
+      alert("Something went wrong. Please try again.");
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -72,14 +76,14 @@ export default function Login() {
             placeholder="Password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            autoComplete="new-password"
+            autoComplete="current-password"
             required
-          />
+        />
 
           <button
             type="button"
             className="login-eye"
-            onClick={() => setShowPassword(!showPassword)}
+            onClick={() => setShowPassword((prev) => !prev)}
             aria-label={showPassword ? "Hide password" : "Show password"}
           >
             {showPassword ? "Hide" : "Show"}
@@ -100,11 +104,7 @@ export default function Login() {
           className="login-hungry"
           disabled={loading}
         >
-          {loading ? (
-            <span className="spinner"></span>
-          ) : (
-            "Login"
-          )}
+          {loading ? "Logging in..." : "Login"}
         </button>
 
         <p className="login-signup">
@@ -115,4 +115,3 @@ export default function Login() {
     </div>
   );
 }
-

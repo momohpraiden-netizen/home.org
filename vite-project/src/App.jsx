@@ -1,4 +1,3 @@
-
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider } from "./context/AuthContext.jsx";
 
@@ -18,16 +17,21 @@ function App() {
     <AuthProvider>
       <BrowserRouter>
         <Routes>
+          {/* MAIN PAGES */}
           <Route path="/" element={<Home />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/login" element={<Login />} />
           <Route path="/boy2" element={<Boy2 />} />
           <Route path="/about" element={<About />} />
           <Route path="/houses" element={<Houses />} />
+
+          {/* SELLER PAGES */}
           <Route path="/sellerregister" element={<SellerRegister />} />
           <Route path="/tearms" element={<Tearms />} />
           <Route path="/seller-dashboard" element={<SellerDashboard />} />
           <Route path="/PostHouse" element={<PostHouse />} />
+
+          {/* UNKNOWN ROUTES */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </BrowserRouter>

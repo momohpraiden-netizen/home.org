@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
   margin: 0;
@@ -10,10 +9,9 @@
   min-height: 100vh;
   background: #f5f8f5;
   font-family: Arial, sans-serif;
-  color: #263b30;
+  color: #000000;
 }
 
-/* NAVBAR */
 
 .houses-navbar {
   width: 100%;
@@ -22,7 +20,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #174d36;
+  background: #000000;
   position: relative;
   z-index: 10;
 }
@@ -48,19 +46,16 @@
 }
 
 .houses-nav-links a:hover {
-  color: #b8e4c5;
+  color: #000000;
 }
 
-/* HERO SECTION */
+
 
 .houses-hero {
   width: 100%;
   min-height: 430px;
   background-image:
-    linear-gradient(
-      rgba(10, 35, 23, 0.65),
-      rgba(10, 35, 23, 0.65)
-    ),
+    linear-gradient(rgba(10, 35, 23, 0.65), rgba(4, 14, 9, 0.65)),
     url("/images/momoh3.jpg");
 
   background-size: cover;
@@ -94,7 +89,7 @@
   display: inline-block;
   padding: 14px 30px;
   background: #d8eddf;
-  color: #174d36;
+  color: #000000;
   text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
@@ -106,7 +101,6 @@
   transform: translateY(-3px);
 }
 
-/* HOUSES CONTENT */
 
 .houses-content {
   width: 100%;
@@ -122,7 +116,7 @@
 }
 
 .houses-heading h2 {
-  color: #174d36;
+  color: #000000;
   font-size: 30px;
   margin-bottom: 8px;
 }
@@ -134,15 +128,13 @@
 
 .houses-heading span {
   background: #e0eee4;
-  color: #174d36;
+  color: #000000;
   padding: 10px 18px;
   border-radius: 25px;
   font-size: 14px;
   font-weight: bold;
   white-space: nowrap;
 }
-
-/* HOUSE GRID */
 
 .houses-grid {
   display: grid;
@@ -163,7 +155,7 @@
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
 }
 
-/* HOUSE IMAGE */
+
 
 .house-image {
   width: 100%;
@@ -188,21 +180,21 @@
   position: absolute;
   top: 15px;
   left: 15px;
-  background: #174d36;
+  background: #000000;
   color: white;
   padding: 7px 13px;
   border-radius: 5px;
   font-size: 12px;
 }
 
-/* HOUSE INFORMATION */
+
 
 .house-info {
   padding: 20px;
 }
 
 .house-info h3 {
-  color: #174d36;
+  color: #000000;
   font-size: 19px;
   margin-bottom: 10px;
 }
@@ -227,7 +219,7 @@
 .house-price {
   margin-top: 18px;
   font-size: 21px !important;
-  color: #174d36;
+  color: #000000;
 }
 
 .house-price small {
@@ -236,13 +228,13 @@
   font-weight: normal;
 }
 
-/* VIEW HOUSE BUTTON */
+
 
 .view-house {
   width: 100%;
   padding: 13px;
   margin-top: 12px;
-  background: #174d36;
+  background: #000000;
   color: white;
   border: none;
   border-radius: 6px;
@@ -255,7 +247,7 @@
   background: #0d3825;
 }
 
-/* MORE PICTURES */
+
 
 .more-pictures {
   margin-top: 20px;
@@ -264,7 +256,7 @@
 }
 
 .more-pictures h4 {
-  color: #174d36;
+  color: #000000;
   font-size: 15px;
   margin-bottom: 13px;
 }
@@ -288,7 +280,6 @@
   margin-top: 10px;
 }
 
-/* DELETE HOUSE BUTTON */
 
 .delete-house-button {
   width: 100%;
@@ -309,10 +300,9 @@
   transform: translateY(-2px);
 }
 
-/* SELLER SECTION */
 
 .houses-seller-section {
-  background: #174d36;
+  background: #000000;
   color: white;
   text-align: center;
   padding: 65px 20px;
@@ -333,7 +323,7 @@
   display: inline-block;
   padding: 14px 25px;
   background: white;
-  color: #174d36;
+  color: #000000;
   border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
@@ -344,8 +334,6 @@
   background: #d8eddf;
   transform: translateY(-3px);
 }
-
-/* TABLET */
 
 @media (max-width: 950px) {
   .houses-grid {
@@ -361,7 +349,6 @@
   }
 }
 
-/* PURCHASE CONTACT SECTION */
 .purchase-contact {
   background: #f0f7f1;
   padding: 25px;
@@ -372,7 +359,7 @@
 }
 
 .purchase-contact h3 {
-  color: #174d36;
+  color: #000000;
   font-size: 19px;
   margin-bottom: 10px;
 }
@@ -384,7 +371,7 @@
   line-height: 1.6;
 }
 
-/* PURCHASE BUTTONS */
+
 .purchase-whatsapp,
 .purchase-call {
   display: inline-block;
@@ -399,20 +386,20 @@
 }
 
 .purchase-whatsapp {
-  background: #25a45a;
+  background: #000000;
 }
 
 .purchase-call {
-  background: #174d36;
+  background: #000000;
 }
 
 .purchase-whatsapp:hover {
-  background: #168642;
+  background: #000000;
   transform: translateY(-3px);
 }
 
 .purchase-call:hover {
-  background: #0d3524;
+  background: #000000;
   transform: translateY(-3px);
 }
 
@@ -434,7 +421,6 @@
     box-sizing: border-box;
   }
 }
-
 
 /* MOBILE */
 

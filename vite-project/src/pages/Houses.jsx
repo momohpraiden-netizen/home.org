@@ -299,7 +299,8 @@ export default function Houses() {
                       ))}
                     </div>
 
-                    {/* PRIVATE OWNER CONTACT */}
+        
+                    {/* PRIVATE OWNER CONTACT */}       
                     <div className="owner-contact">
                       <h3>🔒 Owner's Contact</h3>
 
@@ -351,7 +352,7 @@ export default function Houses() {
                       )}
                     </div>
 
-                    {/* PUBLIC HOME.ORG CONTACT */}
+   {/* PUBLIC HOME.ORG CONTACT */}
                     <div className="purchase-contact">
                       <h3>Contact HOME.ORG</h3>
 
