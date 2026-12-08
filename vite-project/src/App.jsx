@@ -4,7 +4,7 @@ import { AuthProvider } from "./context/AuthContext.jsx";
 import Home from "./pages/home.jsx";
 import Signup from "./pages/Signup.jsx";
 import Login from "./pages/Login.jsx";
-import Boy2 from "./pages/Boy2.jsx";
+import Boy2 from "./pages/boy2.jsx";
 import About from "./pages/about.jsx";
 import Houses from "./pages/Houses.jsx";
 import SellerRegister from "./pages/SellerRegister.jsx";
