@@ -1,7 +1,8 @@
+
 import "./boy2.css";
 import { Link, useNavigate } from "react-router-dom";
 import homeImage from "../images/home.jpg";
-import { useAuth } from "../context/AuthContext";
+import { useAuth } from "../context/AuthContext.jsx";
 
 export default function Boy2() {
   const { user, logout } = useAuth();
