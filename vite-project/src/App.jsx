@@ -1,7 +1,6 @@
 
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
-
-import { AuthProvider } from "./context/Authcontext.jsx";
+import { AuthProvider } from "./context/AuthContext.jsx";
 
 import Home from "./pages/home.jsx";
 import Signup from "./pages/Signup.jsx";
@@ -27,10 +26,8 @@ function App() {
           <Route path="/houses" element={<Houses />} />
           <Route path="/sellerregister" element={<SellerRegister />} />
           <Route path="/tearms" element={<Tearms />} />
-
           <Route path="/seller-dashboard" element={<SellerDashboard />} />
           <Route path="/PostHouse" element={<PostHouse />} />
-
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </BrowserRouter>
