@@ -1,5 +1,4 @@
 
-
 import { createContext, useContext, useState } from "react";
 
 const AuthContext = createContext(null);
@@ -8,7 +7,6 @@ export function AuthProvider({ children }) {
   const [account, setAccount] = useState(null);
   const [user, setUser] = useState(null);
 
-  // REGISTER USER
   function signup(name, email, password) {
     const newAccount = {
       name: name.trim(),
@@ -26,11 +24,8 @@ export function AuthProvider({ children }) {
     return true;
   }
 
-  // LOGIN USER
   function login(email, password) {
-    if (!account) {
-      return false;
-    }
+    if (!account) return false;
 
     const enteredEmail = email.trim().toLowerCase();
 
@@ -49,20 +44,12 @@ export function AuthProvider({ children }) {
     return false;
   }
 
-  // LOGOUT USER
   function logout() {
     setUser(null);
   }
 
   return (
-    <AuthContext.Provider
-      value={{
-        user,
-        signup,
-        login,
-        logout,
-      }}
-    >
+    <AuthContext.Provider value={{ user, signup, login, logout }}>
       {children}
     </AuthContext.Provider>
   );
@@ -71,4 +58,3 @@ export function AuthProvider({ children }) {
 export function useAuth() {
   return useContext(AuthContext);
 }
-
